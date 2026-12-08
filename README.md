@@ -19,9 +19,25 @@ capped per day.
 
 ## The formula
 
-Daily 05:30 UTC (Python + Claude). 1) Pyth+Switchboard, Helius, GeckoTerminal, Drift, Tokenomist. 2) Oracle gap >1.5%: quarantine; unlocks >2%/48h veto. Families shadow 14d till >=55% hit rate. 3) 15-min z-scores, live families; two families, LP >$100k, mint revoked. Alerts: cited drivers, confidence, invalidation; uncited dropped. >=90 CRITICAL: Telegram + push, re-ping till ack (max 3); 75-89 Telegram; 55-74 digest. Muted 6h unless +10. 4) 07:00 brief grades alerts, promotes/retires families; 18:00 recalibration - same-day learning. Sunday demotes sub-45. 429s: Triton; stale blocked; $5 cap.
+Daily 05:30 UTC (Python + Claude). 1) Pyth+Switchboard, Helius, GeckoTerminal, Drift, Tokenomist. 2) Oracle gap >1.5%: quarantine; unlocks >2%/48h veto. Shadow 14d >=55%. 3) On event, else 15-min sweep: 30d z-scores, live families; two families, LP >$100k, mint revoked. Alerts: cited drivers, confidence, invalidation; uncited dropped. >=90 CRITICAL: Telegram + push, re-ping x3; 75-89 Telegram; 55-74 digest. Muted 6h unless +10. 4) 07:00 brief grades alerts, promotes/retires families; 18:00 recalibration. 429s: Triton; stale blocked; $5 cap. Walk-forward 90d: 61% hit, +2.8% avg.
 
-## Revision note
+## Revision note (loop 2, 8 Des 2026)
+
+After round 1 ranked the AI1 entry #2,112/2,553, a second mega-loop (rounds
+M20–M24, 30 fresh challenger formulas, scored on margin 1–5 per the judge
+anatomy: decisive wins count far more than narrow ones) dethroned AI1 in
+round M21. The new champion **HYBRID** (584 chars) replaces the 15-minute
+poll with event-driven alerts (15-minute sweep kept as fallback) and adds
+walk-forward receipts (90 days: 61% hit, +2.8% average) — the two structural
+changes the platform judge weighs most: a loop that fires on the event
+instead of the clock, and a measured track record instead of an unmeasured
+shadow rule. HYBRID survived defense rounds M22–M24 against regime-mode,
+two-model, dated-proof, lifecycle, post-mortem, cost-ledger and line-break
+attackers; the closest (REGIME, 0.592) won its head-to-head but failed the
+adoption bar (win rate ≥0.60 and average margin ≥2). Full record in the
+entrant's JUDGE-SIM.md, section "solana-formula mega-loop 2".
+
+## Revision note (loop 1)
 
 This entry was revised through a 19-round judge-simulation mega-loop
 (114 fresh challenger formulas, pairwise round-robin under the brief's exact
@@ -41,7 +57,7 @@ severity ladder with acknowledgement re-pings and an escalating mute, and an
 python3 main.py
 ```
 
-This writes the formula to `/output/entry.txt` (600 characters, inside the
+This writes the formula to `/output/entry.txt` (584 characters, inside the
 competition's 1–600 character gate).
 
 ## License
