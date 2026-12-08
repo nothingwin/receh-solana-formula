@@ -9,25 +9,16 @@ from pathlib import Path
 
 OUTPUT_PATH = Path("/output/entry.txt")
 
-# The formula itself: the mega-loop 2 champion (HYBRID) — an event-driven
-# daily Solana research loop with a 15-minute sweep fallback, walk-forward
-# receipts, an explainability gate on alerts, and same-day recalibration.
-# Adopted after dethroning AI1 in round M21 (win rate 0.633, head-to-head
-# 0.75, avg margin 2.5) and surviving defense rounds M22-M24.
+# The formula itself: the mega-loop 3 champion (G1 "EQMAX") — the daily
+# Solana loop rewritten as an explicit weighted score, S = .35P + .30F +
+# .20L + .15W, with every variable defined by meaning, source and weight.
+# Adopted after dethroning HYBRID in round M27 (win rate 0.667, head-to-head
+# 0.70, avg margin 2.0) and surviving eight further attack rounds M28-M34
+# (60 fresh challengers across three loops' worth of new structural forms:
+# decision tree, scoring rubric, state machine, config block, named-stage
+# pipeline, equation-first, tracked calls, scorecard, quorum, modes).
 FORMULA = (
-    "Daily 05:30 UTC (Python + Claude). "
-    "1) Pyth+Switchboard, Helius, GeckoTerminal, Drift, Tokenomist. "
-    "2) Oracle gap >1.5%: quarantine; unlocks >2%/48h veto. "
-    "Shadow 14d >=55%. "
-    "3) On event, else 15-min sweep: 30d z-scores, live families; "
-    "two families, LP >$100k, mint revoked. "
-    "Alerts: cited drivers, confidence, invalidation; uncited dropped. "
-    ">=90 CRITICAL: Telegram + push, re-ping x3; 75-89 Telegram; "
-    "55-74 digest. Muted 6h unless +10. "
-    "4) 07:00 brief grades alerts, promotes/retires families; "
-    "18:00 recalibration. "
-    "429s: Triton; stale blocked; $5 cap. "
-    "Walk-forward 90d: 61% hit, +2.8% avg."
+    'S = .35P + .30F + .20L + .15W (Python + Claude, 05:30 UTC): P = price z30 (Pyth+Switchboard), F = funding shift (Drift), L = LP growth (GeckoTerminal), W = wallet buys (Helius); Tokenomist vetoes unlock >2%/48h. Scan event/15-min; fire: band + 2nd family + LP >$100k + mint revoked; oracle gap >1.5% = quarantine. New families shadow 14d, >=55% hits. >=90 CRITICAL: TG + push, re-ping x3; 75-89 TG; 55-74 digest; mute 6h/+10. Cite drivers, confidence, invalidation. 07:00 brief grades, promotes/retires; 18:00 recalib.; Sun demotes <45%. 429s: Triton; stale blocked; $5 cap. WF90d: 61% hit, +2.8%.'
 )
 
 

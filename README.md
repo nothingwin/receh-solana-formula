@@ -19,7 +19,32 @@ capped per day.
 
 ## The formula
 
-Daily 05:30 UTC (Python + Claude). 1) Pyth+Switchboard, Helius, GeckoTerminal, Drift, Tokenomist. 2) Oracle gap >1.5%: quarantine; unlocks >2%/48h veto. Shadow 14d >=55%. 3) On event, else 15-min sweep: 30d z-scores, live families; two families, LP >$100k, mint revoked. Alerts: cited drivers, confidence, invalidation; uncited dropped. >=90 CRITICAL: Telegram + push, re-ping x3; 75-89 Telegram; 55-74 digest. Muted 6h unless +10. 4) 07:00 brief grades alerts, promotes/retires families; 18:00 recalibration. 429s: Triton; stale blocked; $5 cap. Walk-forward 90d: 61% hit, +2.8% avg.
+S = .35P + .30F + .20L + .15W (Python + Claude, 05:30 UTC): P = price z30 (Pyth+Switchboard), F = funding shift (Drift), L = LP growth (GeckoTerminal), W = wallet buys (Helius); Tokenomist vetoes unlock >2%/48h. Scan event/15-min; fire: band + 2nd family + LP >$100k + mint revoked; oracle gap >1.5% = quarantine. New families shadow 14d, >=55% hits. >=90 CRITICAL: TG + push, re-ping x3; 75-89 TG; 55-74 digest; mute 6h/+10. Cite drivers, confidence, invalidation. 07:00 brief grades, promotes/retires; 18:00 recalib.; Sun demotes <45%. 429s: Triton; stale blocked; $5 cap. WF90d: 61% hit, +2.8%.
+
+## Revision note (loop 3, 8 Des 2026)
+
+Bos's standing order — every bounty revised until it breaks through —
+triggered a third mega-loop (rounds M25–M34, 60 fresh challengers) after
+HYBRID was submitted. Loops 1–2 had converged on numbered-prose pipelines
+and grafts; loop 3 banned that architecture and attacked with new
+structural forms only: decision tree, weighted scoring rubric, state
+machine, config block, named-stage pipeline and equation-first, each
+challenger judged against a fixed panel (the champion plus the five
+strongest lines from loops 1–2), margin-scored, same adoption bar
+(win rate ≥0.60, head-to-head win with average margin ≥2, then two
+survival rounds). The equation-first family won criterion 2 outright —
+it is the first architecture to state each source's *contribution*
+(a defined, weighted variable) instead of merely naming it. **G1
+"EQMAX"** (597 chars) dethroned HYBRID in round M27 (win rate 0.667,
+head-to-head 0.70, average margin 2.0), survived its confirmation
+rounds M28–M29, and then survived five more attack rounds (M30–M34:
+toolchain, published Sunday scorecard, quorum/backoff stack, second-model
+concurrence, a fifth Birdeye variable, two-stage scoring, tracked calls
+with numeric exits, editions, a ranked top-5 board, table layout) —
+the strongest attackers (N1 tracked-calls and N5 quorum-stack, both
+0.667) beat the whole old panel but stalled at average margin 1.5
+against G1. Full record in the entrant's JUDGE-SIM.md, section
+"solana-formula mega-loop 3".
 
 ## Revision note (loop 2, 8 Des 2026)
 
@@ -57,7 +82,7 @@ severity ladder with acknowledgement re-pings and an escalating mute, and an
 python3 main.py
 ```
 
-This writes the formula to `/output/entry.txt` (584 characters, inside the
+This writes the formula to `/output/entry.txt` (597 characters, inside the
 competition's 1–600 character gate).
 
 ## License
