@@ -31,3 +31,8 @@ competition's 1–600 character gate).
 ## License
 
 MIT — see `LICENSE`.
+
+[![make.fun](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f.svg)](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
+![rank](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f/nothingwin/receh-solana-formula/rank.svg)
+![reward](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f/nothingwin/receh-solana-formula/reward.svg)
+[Bounty page](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
