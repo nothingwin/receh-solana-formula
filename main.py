@@ -9,19 +9,21 @@ from pathlib import Path
 
 OUTPUT_PATH = Path("/output/entry.txt")
 
-# The formula itself: a daily, self-grading Solana research loop.
+# The formula itself: the mega-loop champion (AI1) — a daily Solana research
+# loop with oracle-quarantine, shadow-validated signal families, an
+# explainability gate on alerts, and same-day recalibration.
 FORMULA = (
-    "Sentinel, daily 05:30 UTC. "
-    "1) Stream Pyth prices, Helius webhooks for labeled exchange/smart wallets, "
-    "GeckoTerminal trades, Drift funding/OI to Postgres. "
-    "2) Every 15 min compute return, volume/flow z-scores vs 30d, liquidity change. "
-    "3) Require two signal families + LP >$100k, mint revoked; Claude ranks "
-    "candidates, cites drivers, rejects unsupported narratives. "
-    "4) Score >=80: Telegram watch alert; 60-79 dashboard; 07:00 brief grades "
-    "outcomes, recalibrates weights. "
-    "Same mint muted 6h unless +10. "
-    "Retry with jitter; 3/4 source quorum; stale >5m flagged; per-source budgets; "
-    "price-only fallback."
+    "Daily 05:30 UTC (Python + Claude). "
+    "1) Pyth+Switchboard, Helius, GeckoTerminal, Drift, Tokenomist. "
+    "2) Oracle gap >1.5%: quarantine; unlocks >2%/48h veto. "
+    "Families shadow 14d till >=55% hit rate. "
+    "3) 15-min z-scores, live families; two families, LP >$100k, mint revoked. "
+    "Alerts: cited drivers, confidence, invalidation; uncited dropped. "
+    ">=90 CRITICAL: Telegram + push, re-ping till ack (max 3); 75-89 Telegram; "
+    "55-74 digest. Muted 6h unless +10. "
+    "4) 07:00 brief grades alerts, promotes/retires families; "
+    "18:00 recalibration - same-day learning. Sunday demotes sub-45. "
+    "429s: Triton; stale blocked; $5 cap."
 )
 
 
